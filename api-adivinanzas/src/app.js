@@ -1,6 +1,6 @@
 import express from "express";
 import cors from "cors";
-import PartidasRouter from "./service/PartidasService.js";
+import PartidasRouter from "./service/PartidaService.js";
 
 const app = express();
 
